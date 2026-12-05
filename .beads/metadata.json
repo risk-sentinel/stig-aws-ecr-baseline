@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "stig_aws_ecr_baseline",
+  "project_id": "4f4a581d-92f2-4b95-9249-19d273d330c3"
+}
